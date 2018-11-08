@@ -54,7 +54,7 @@ www.isid.org
 **Imperial College London**
 
 **HealthMap** 
-Since 2006, the HealthMap team, as part of Boston Children’s Hospital’s Computational Epidemiology Lab, has been an established global leader in utilizing online informal sources for disease outbreak monitoring and real-time surveillance of emerging public health threats. 
+- Since 2006, the HealthMap team, as part of Boston Children’s Hospital’s Computational Epidemiology Lab, has been an established global leader in utilizing online informal sources for disease outbreak monitoring and real-time surveillance of emerging public health threats. 
 
 HealthMap is part of a new generation of health surveillance systems that help supplement existing public health systems by focusing on event-based monitoring of infectious diseases by leveraging Internet news and other electronic media. As a part of research projects and grants, from a variety of sources – such as foundations, government programs, and commercial companies -  the team has expanded on their previous work on the HealthMap system, to develop numerous web-based infectious disease surveillance platforms. These platforms all focus on speeding the time to outbreak detection and on keeping a more sensitive pulse on changes in outbreak progression. 
 
