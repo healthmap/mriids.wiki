@@ -1,7 +1,6 @@
 **mriids (Mapping the Risk of International Infectious Disease Spread)** aims to equip key health decision makers with tools that allow for better readiness and ability to respond in an informed and timely manner to infectious diseases outbreaks. Through a map-based interface and intelligent algorithm that leverages publicly available data, MRIIDS communicates currently reported cases of infectious disease and provides short-term predictions of disease spread across a region. It serves as an international, early warning system that helps mitigate the catastrophic effects of outbreaks by strengthening capacity, supporting resource allocation decisions, and informing public health planning. Seed funding for the pilot project was awarded through USAID’s “Combating Zika and Future Threats: A Grand Challenge for Development” program.
 
-## **Data sources:**
-## **Real-time infectious diseases outbreak surveillance data:**
+## **Data sources: Real-time infectious diseases outbreak surveillance data:**
 
 ProMED reports are based on innovative and informal disease surveillance, which allows ProMED to disseminate information faster than traditional surveillance systems. By relying on local media, professional networks and on-the-ground experts, ProMED is able to highlight occurrences of emerging infectious diseases and outbreaks to its subscribers in near real-time. Reports are curated by specialist moderators who provide expert commentary, supply references to previous reports and to the scientific literature, and put the report in perspective for a diverse readership. These reports are simultaneously sent out to subscribers via email and posted to ProMED's website and are also disseminated by social media, RSS feeds and smartphone apps. www.promedmail.org
 
