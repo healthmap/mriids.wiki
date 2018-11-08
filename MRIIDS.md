@@ -48,6 +48,7 @@ associated with the forecasts.
 ProMED is composed of 50 subject matter experts located in 35 countries who actively monitor media, professional networks, and other sources to detect the earliest warning signs of an emerging infectious disease or toxic exposure event. ProMED subscribers often submit reports of cases or findings as well. The team of human, plant, and animal disease experts screen, review, and investigate reports before posting to the network and provide contextual and background commentary. 
 
 ProMED has unprecedented impact and influence within the infectious disease community. ProMED reaches well over 100,000 subscribers and followers multiple times each day. This allows us to call on a huge base of interested parties to provide information and insight into pressing issues and emergency events. It has also allowed ProMED to build a worldwide reputation for transparency, accuracy, and timeliness. ProMED is available in several languages and as regional networks.
+
 www.promedmail.org
 www.isid.org
 
